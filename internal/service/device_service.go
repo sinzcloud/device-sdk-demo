@@ -1,6 +1,6 @@
 package service
 
-import sdk "github.com/sinzcloud/device-sdk"
+import sdk "github.com/sinzcloud/device-sdk/go"
 
 type DeviceService struct {
 	client *sdk.Client

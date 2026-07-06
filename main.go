@@ -4,15 +4,15 @@ import (
 	"fmt"
 	"os"
 
-	sdk "github.com/sinzcloud/device-sdk"
+	sdk "github.com/sinzcloud/device-sdk/go"
 )
 
 func main() {
 	client := sdk.NewClient()
 
-	fmt.Println("🚀 IoT Demo App using gosdk v2.0.0 (Updated)")
+	fmt.Println("🚀 Device SDK Go Demo using gosdk v2.0.0 (Updated)")
 
-		// 1. 统一登录授权
+	// 1. 统一登录授权
 	_, err := client.Login("admin", "admin1234")
 	if err != nil {
 		fmt.Printf("❌ login failed: %v\n", err)

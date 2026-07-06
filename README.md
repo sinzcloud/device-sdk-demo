@@ -1,16 +1,16 @@
-# IoT Demo App (uses gosdk v2.0.0)
+# Device SDK Go Demo (使用 Go SDK)
 
-## Run
+## 运行方法
 
 ```bash
 go mod tidy
 go run main.go
 ```
 
-## Architecture
+## 架构调用链
 
-iot-demo-app
+device-sdk-go-demo
   ↓
-gosdk v2.0.0
+Go SDK (pkg/openapi)
   ↓
 IoT API
